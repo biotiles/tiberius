@@ -6,3 +6,30 @@ __default__:
    mem: 16G
    output: $(pwd)/log/cluster-logs/slurm-%j.out
    error: $(pwd)/log/cluster-logs/slurm-%j.err
+tiberius:
+   job-name: tiberius
+   mem: 64G
+   cpus-per-task: 20
+   time: "01:00:00"
+split_proteins:
+   job-name: split
+   mem: 4G
+   cpus-per-task: 2
+   time: "01:00:00"
+interproscan:
+   job-name: ipr
+   mem: 76G
+   cpus-per-task: 20
+   time: "08:00:00"
+gather_iprscan:
+   job-name: gipr
+   mem: 32G
+   cpus-per-task: 4
+   time: "01:00:00"
+reformat_annotations:
+   job-name: refan
+   mem: 32G
+   cpus-per-task: 4
+   time: "01:00:00"
+
+   
