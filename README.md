@@ -1,4 +1,4 @@
-![Logo](.assets/biotiles-template.png)
+![Logo](.assets/logo.png)
 
 ## biotiles/tiberius
 
