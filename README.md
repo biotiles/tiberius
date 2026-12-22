@@ -1,6 +1,6 @@
 ![Logo](.assets/logo.png)
 
-## biotiles/tiberius
+## biotiles/annotate
 
 This tile performs genome annotation with tiberius and subsequent functional annotation of the predicted gene models with interproscan.
 
